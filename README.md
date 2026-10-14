@@ -32,4 +32,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0242-valid-anagram) |
+## Array
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0039-combination-sum) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
