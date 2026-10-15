@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0242-valid-anagram) |
 ## String
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0040-combination-sum-ii) |
 ## Backtracking
