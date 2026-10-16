@@ -40,12 +40,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0040-combination-sum-ii) |
+| [0090-subsets-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0090-subsets-ii) |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
 ## Backtracking
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0040-combination-sum-ii) |
+| [0090-subsets-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0090-subsets-ii) |
 ## Enumeration
 |  |
 | ------- |
@@ -66,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
