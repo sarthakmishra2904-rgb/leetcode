@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0014-longest-common-prefix) |
 | [0039-combination-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0046-permutations) |
 | [0090-subsets-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0090-subsets-ii) |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
 ## Backtracking
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0046-permutations) |
 | [0090-subsets-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0090-subsets-ii) |
 ## Enumeration
 |  |
