@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0509-fibonacci-number) |
+| [2235-add-two-integers](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2235-add-two-integers) |
 ## Dynamic Programming
 |  |
 | ------- |
