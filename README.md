@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0137-single-number-ii) |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Backtracking
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Number Theory
 |  |
 | ------- |
