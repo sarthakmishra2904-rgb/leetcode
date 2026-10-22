@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0051-n-queens) |
 | [0090-subsets-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0090-subsets-ii) |
+| [0401-binary-watch](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0401-binary-watch) |
 ## Enumeration
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0137-single-number-ii) |
+| [0401-binary-watch](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0401-binary-watch) |
 ## Trie
 |  |
 | ------- |
