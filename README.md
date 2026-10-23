@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0242-valid-anagram) |
+| [0541-reverse-string-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0541-reverse-string-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -129,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0053-maximum-subarray) |
+## Two Pointers
+|  |
+| ------- |
+| [0541-reverse-string-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0541-reverse-string-ii) |
 <!---LeetCode Topics End-->
