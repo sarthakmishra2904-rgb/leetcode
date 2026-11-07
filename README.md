@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0242-valid-anagram) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Array
 |  |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0137-single-number-ii) |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0485-max-consecutive-ones) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
 |  |
@@ -139,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0541-reverse-string-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0541-reverse-string-ii) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Matrix
 |  |
 | ------- |
