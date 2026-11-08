@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0242-valid-anagram) |
+| [0870-advantage-shuffle](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0870-advantage-shuffle) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Array
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0870-advantage-shuffle](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0870-advantage-shuffle) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0541-reverse-string-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0541-reverse-string-ii) |
+| [0870-advantage-shuffle](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0870-advantage-shuffle) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Matrix
 |  |
@@ -161,4 +164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0169-majority-element) |
+## Greedy
+|  |
+| ------- |
+| [0870-advantage-shuffle](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0870-advantage-shuffle) |
 <!---LeetCode Topics End-->
