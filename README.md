@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2235-add-two-integers) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0258-add-digits) |
 ## Primality Test
 |  |
 | ------- |
@@ -189,4 +191,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
