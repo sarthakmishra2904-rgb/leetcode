@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0258-add-digits) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0069-sqrtx) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
@@ -195,4 +197,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0258-add-digits) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
