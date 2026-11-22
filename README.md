@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0242-valid-anagram) |
 | [0541-reverse-string-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0541-reverse-string-ii) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Sorting
 |  |
 | ------- |
