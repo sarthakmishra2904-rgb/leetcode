@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0509-fibonacci-number) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0066-plus-one) |
 | [0090-subsets-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0090-subsets-ii) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0055-jump-game) |
 | [0870-advantage-shuffle](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0870-advantage-shuffle) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## String Matching
