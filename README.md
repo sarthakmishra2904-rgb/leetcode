@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0066-plus-one) |
 | [0090-subsets-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0054-spiral-matrix) |
 ## Counting
 |  |
 | ------- |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0258-add-digits) |
 | [3360-stone-removal-game](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/3360-stone-removal-game) |
 ## Newton's Method
