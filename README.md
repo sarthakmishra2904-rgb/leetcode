@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0070-climbing-stairs) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0040-combination-sum-ii) |
+| [0045-jump-game-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0051-n-queens) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0055-jump-game) |
 | [0870-advantage-shuffle](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0870-advantage-shuffle) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
