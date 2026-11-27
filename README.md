@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0035-search-insert-position) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0069-sqrtx) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0169-majority-element) |
 ## Two Pointers
