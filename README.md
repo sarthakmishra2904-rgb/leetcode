@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0070-climbing-stairs) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0050-powx-n) |
 | [0233-number-of-digit-one](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0233-number-of-digit-one) |
 | [0509-fibonacci-number](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
