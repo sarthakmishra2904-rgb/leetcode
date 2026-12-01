@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0292-nim-game) |
 | [0509-fibonacci-number](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0509-fibonacci-number) |
+| [1201-ugly-number-iii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1201-ugly-number-iii) |
 | [2235-add-two-integers](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2235-add-two-integers) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3360-stone-removal-game](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/3360-stone-removal-game) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1201-ugly-number-iii) |
 ## Primality Test
 |  |
 | ------- |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0069-sqrtx) |
+| [1201-ugly-number-iii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
@@ -281,4 +284,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
