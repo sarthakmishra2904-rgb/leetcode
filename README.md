@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
 | [0233-number-of-digit-one](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0233-number-of-digit-one) |
 | [0258-add-digits](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0258-add-digits) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0870-advantage-shuffle](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0870-advantage-shuffle) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0189-rotate-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0189-rotate-array) |
 | [0541-reverse-string-ii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0541-reverse-string-ii) |
 | [0870-advantage-shuffle](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0870-advantage-shuffle) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
