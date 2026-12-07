@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0704-binary-search) |
 | [0870-advantage-shuffle](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0870-advantage-shuffle) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0069-sqrtx) |
+| [0704-binary-search](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/0704-binary-search) |
 | [1201-ugly-number-iii](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sarthakmishra2904-rgb/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
